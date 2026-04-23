@@ -1,0 +1,15 @@
+
+> newtechven-site@0.1.0 dev
+> next dev
+
+▲ Next.js 16.1.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.1.61:3000
+
+✓ Starting...
+✓ Ready in 2.3s
+ GET / 200 in 2.1s (compile: 1620ms, render: 442ms)
+ GET / 200 in 508ms (compile: 17ms, render: 491ms)
+ GET /services 200 in 169ms (compile: 111ms, render: 58ms)
+ GET / 200 in 95ms (compile: 10ms, render: 84ms)
+^C
